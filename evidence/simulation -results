@@ -1,0 +1,16 @@
+VLSI DESIGN INTERNSHIP – TASK 01
+Simulation Results
+
+Tool: Icarus Verilog
+
+Test 1: Normal Input
+Tested: 16 binary input combinations
+Observed Result: [Paste actual terminal result]
+
+Test 2: Missing Input
+Input: X
+Observed Result: [Paste actual terminal result]
+
+Test 3: High Impedance
+Input: Z
+Observed Result: [Paste actual terminal result]
