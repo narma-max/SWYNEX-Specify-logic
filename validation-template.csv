@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Output matches truth table,16 binary combinations checked,,
+T02,Missing input X,Output becomes X,Output becomes X,,
+T03,High impedance Z,Output becomes X,Output becomes X,,
